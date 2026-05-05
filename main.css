@@ -1,0 +1,194 @@
+.story-body {
+	margin: 0px;
+	font-family: "Didot", sans-serif;
+	font-size: 20px;
+	line-height: 32px;
+	max-width: 700px;
+}
+ 
+.site-banner {
+	background-color: mediumpurple;
+	text-align: center;
+	padding-top: 10px;
+	padding-bottom: 8px;
+	font-family: "Didot", sans-serif;
+}
+ 
+.site-banner {
+	color: white;
+	font-family: "Didot", sans-serif;
+	font-size: 13px;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	margin: 0;
+	padding-bottom: 4px;
+}
+ 
+.article {
+	max-width: 1200px;
+	margin-right: auto;
+	margin-left: auto;
+	padding-top: 0px;
+	padding-bottom: 0px;
+	padding-right: 10px;
+	padding-left: 10px;
+}
+ 
+.story-header {
+	font-family: "Didot", sans-serif;
+	max-width: 700px;
+}
+ 
+.news-section {
+	font-family: "Didot", sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	margin-top: 32px;
+	margin-bottom: 6px;
+	color: darkblue;
+}
+ 
+h1 {
+	font-family: "Didot", serif;
+	font-size: 46px;
+	margin-bottom: 0px;
+	font-weight: normal;
+	line-height: 1.15;
+}
+ 
+.deck {
+	font-family: "Didot", serif;
+	font-size: 20px;
+	line-height: 1.5;
+	margin-top: 12px;
+	margin-bottom: 12px;
+	color: #222;
+}
+ 
+.byline {
+	font-family: "Didot", sans-serif;
+	font-size: 16px;
+	margin-bottom: 2px;
+	margin-top: 16px;
+	color: darkblue;
+}
+ 
+.publish-date {
+	font-family: "Didot", sans-serif;
+	font-size: 14px;
+	margin-top: 0px;
+	color: darkblue;
+}
+ 
+.header-rule {
+	border: none;
+	border-top: 3px solid black;
+	margin-top: 16px;
+	margin-bottom: 24px;
+	max-width: 700px;
+}
+ 
+.photo {
+	width: 100%;
+}
+ 
+.photo-caption {
+	color: #666666;
+	font-size: 14px;
+	margin-top: 4px;
+	line-height: 18px;
+	font-family: "Franklin Gothic Medium", "Arial Narrow", sans-serif;
+}
+ 
+.story-body p {
+	margin-top: 0;
+	margin-bottom: 24px;
+}
+
+.chart-block {
+	max-width: 700px;
+	margin-top: 36px;
+	margin-bottom: 36px;
+}
+ 
+.chart-container {
+	min-height: 480px;
+	width: 100%;
+}
+ 
+.chart-note {
+	font-family: "Didot", sans-serif;
+	font-size: 13px;
+	color: darkblue;
+	margin-top: 8px;
+	line-height: 18px;
+}
+ 
+.section-hed {
+	font-family: "Didot", serif;
+	font-size: 26px;
+	font-weight: normal;
+	margin-top: 40px;
+	margin-bottom: 10px;
+	max-width: 700px;
+	border-top: 1px solid #ccc;
+	padding-top: 24px;
+}
+ 
+.Resources {
+	max-width: 700px;
+	border-top: 1px solid black;
+	margin-top: 48px;
+	padding-top: 14px;
+}
+ 
+.method-hed {
+	font-family: "Didot", sans-serif;
+	font-size: 14px;
+	font-weight: bold;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	margin-bottom: 6px;
+}
+ 
+.method-text {
+	font-family: "Didot", sans-serif;
+	font-size: 14px;
+	color: #444;
+	line-height: 1.6;
+}
+ 
+.story-footer {
+	max-width: 700px;
+	border-top: 1px solid black;
+	margin-top: 48px;
+}
+ 
+.story-footer h3 {
+	font-family: "Didot", sans-serif;
+	font-size: 16px;
+	font-weight: normal;
+	margin-top: 16px;
+	margin-bottom: 4px;
+}
+ 
+.story-footer h2 {
+	font-family: "Didot", serif;
+	font-size: 28px;
+	font-weight: normal;
+	margin-bottom: 0px;
+}
+ 
+.footer-info {
+	font-family: "Didot", sans-serif;
+	font-size: 14px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #e9e9e9;
+	color: #444;
+}
+.chart-block * {
+  font-family: unset;
+}
